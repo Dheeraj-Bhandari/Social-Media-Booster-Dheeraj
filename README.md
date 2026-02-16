@@ -6,9 +6,9 @@ A campaign management app with dashboard analytics and news integration.
 
 ## Live Demo
 
-- Frontend: [your-vercel-url]
-- Backend API: [your-render-url]
-- API Docs: [your-render-url]/docs
+- Frontend: https://social-media-booster-dheeraj.vercel.app/
+- Backend API: https://social-media-booster-dheeraj.onrender.com
+- API Docs: https://social-media-booster-dheeraj.onrender.com/docs
 
 ## Features
 
